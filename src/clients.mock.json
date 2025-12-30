@@ -1,0 +1,21 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "balance": 1000.50,
+    "card_number": "1234567890",
+    "isActive": true,
+    "additional_info": "{\"phone\":\"+1234567890\",\"address\":\"123 Main St\",\"city\":\"New York\"}",
+    "family_members": ["Jane Doe", "Bob Doe"]
+  },
+  {
+    "name": "Sarah Williams",
+    "email": "sarah.williams@example.com",
+    "balance": 2500.75,
+    "card_number": "9876543210",
+    "isActive": true,
+    "additional_info": "{\"phone\":\"+1987654321\",\"address\":\"456 Oak Ave\",\"city\":\"Los Angeles\"}",
+    "family_members": ["Mike Williams", "Emma Williams"]
+  }
+]
+

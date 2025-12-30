@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Alice Johnson",
+    "email": "alice.johnson@bank.com",
+    "employee_number": "EMP0012345"
+  },
+  {
+    "name": "Bob Smith",
+    "email": "bob.smith@bank.com",
+    "employee_number": "EMP0056789"
+  }
+]
+
